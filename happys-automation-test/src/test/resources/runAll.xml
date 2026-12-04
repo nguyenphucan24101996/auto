@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Run Flow Register Staff">
+	<listeners>
+		<listener class-name="reportConfig.ExtentTestListener"/>
+	</listeners>
+	<suite-files>
+		<suite-file path="runFlowCashSupply.xml"></suite-file>
+		<suite-file path="runFlowImmdiateSupply.xml"></suite-file>
+		<suite-file path="runFlowMonthSupply.xml"></suite-file>
+		<suite-file path="runFlowWeekSupply.xml"></suite-file>
+	</suite-files>
+</suite> 

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite parallel="false" name="Run Flow Register Staff">
+	<test name="Run Create Schedule Interview">
+	<parameter name="url" value="https://speedtest-happys03.sumajob.com/login" />
+		<parameter name="browser" value="chrome" />
+		<classes>
+			<class name="testcases.happys.user.Create_Interview" />
+		</classes>
+	</test>
+</suite>

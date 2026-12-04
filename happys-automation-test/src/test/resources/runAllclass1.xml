@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Run Flow Register Staff">
+	<listeners>
+		<listener class-name="reportConfig.ExtentTestListener"/>
+	</listeners>
+	<test name="Run All Mainflow">
+		<parameter name="url" value="https://speedtest-web03.sumajob.com/info/regist_agree1" />
+		<parameter name="browser" value="h_chrome" />
+		<classes>
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromSumajob" />
+			<class name="testcases.happys.user.Flow_CashSupplyApplyFromSumajob" />
+			<class name="testcases.happys.user.Flow_ImmediatelySupplyFromSumajob" />
+			<class name="testcases.happys.user.Flow_MonthSupplyApplyFromSumajob" />
+			<class name="testcases.happys.user.Flow_CashSupplyApplyFromHappys" />
+			<class name="testcases.happys.user.Flow_ImmediatelySupplyFromHappys" />
+			<class name="testcases.happys.user.Flow_MonthSupplyApplyFromHappys" />
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromHappys" />
+			<class name="testcases.happys.user.Flow_CashSupplyApplyFromHappys_01" />
+			<class name="testcases.happys.user.Flow_ImmediatelySupplyFromHappys_01" />
+			<class name="testcases.happys.user.Flow_MonthSupplyApplyFromHappys_01" />
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromHappys_01"/>
+		</classes>
+	</test>
+</suite> 

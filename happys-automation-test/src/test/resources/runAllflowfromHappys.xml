@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Run All Mainflow Happys OrderCopy">
+    <listeners>
+        <listener class-name="reportConfig.ExtentTestListener"/>
+    </listeners>
+    <test name="Run All Mainflow">
+<!--        <parameter name="url" value="https://speedtest-web03.sumajob.com/info/regist_agree1" />-->
+        <parameter name="url" value="https://test-qa03-web.sumajob.com/info/regist_agree1" />
+        <parameter name="browser" value="chrome" />
+       <classes>
+            <class name="testcases.happys.user.Flow_CashSupplyApplyFromHappys" />
+            <class name="testcases.happys.user.Flow_ImmediatelySupplyFromHappys" />
+            <class name="testcases.happys.user.Flow_MonthSupplyApplyFromHappys" />
+            <class name="testcases.happys.user.Flow_WeekSupplyApplyFromHappys" />
+        </classes>
+    </test>
+</suite>

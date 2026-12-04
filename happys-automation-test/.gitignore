@@ -1,0 +1,8 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+test-output/*
+extentV5/*
+.idea/*
+target/*
+allure-results/*

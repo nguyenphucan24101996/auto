@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="false" name="Run Flow Register Staff">
+
+	<test name="Run All Mainflow">
+		<parameter name="url" value="https://speedtest-web03.sumajob.com/info/regist_agree1" />
+		<parameter name="browser" value="h_chrome" />
+		<classes>
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromSumajob" />
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromHappys" />
+			<class name="testcases.happys.user.Flow_WeekSupplyApplyFromHappys_01" />
+		</classes>
+	</test>
+</suite> 
